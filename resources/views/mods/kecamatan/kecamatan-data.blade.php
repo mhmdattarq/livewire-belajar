@@ -19,15 +19,13 @@
     <div class="row">
         <div class="col-12">
             <div class="card">
-                <div class="card-body">
-                    <h4 class="card-title">Data Kecamatan</h4>
-                    <hr>
-                    <table id="myTable" class="table table-striped table-bordered dt-responsive nowrap"
-                        style="border-collapse: collapse; border-spacing: 0; width: 100%;">
+                <div class="card-body" wire:ignore>
+                    <livewire:alert />
+                    <table id="myTable" class="table table-bordered dt-responsive nowrap table-striped">
                         <thead>
                             <tr>
                                 <th style="width: 5px">Check</th>
-                                <th style="width: 5px">#</th>
+                                <th style="width: 5px"></th>
                                 <th style="width: 5px">No</th>
                                 <th>Nama</th>
                             </tr>
@@ -40,18 +38,20 @@
                                 <th class="text-center"></th>
                                 <th class="text-center"></th>
                                 <th class="text-center">
-                                    <input type="text"
-                                        class="form-control form-control-sm text-center search-col-dt">
+                                    <input type="text" class="form-control form-control-sm text-center search-col-dt">
                                 </th>
                             </tr>
                         </thead>
-                        <tbody>
-
-                        </tbody>
+                        <tbody></tbody>
                     </table>
                 </div>
             </div>
-        </div> <!-- end col -->
-    </div> <!-- end row -->
+        </div>
+    </div>
+    {{-- ini ngehook ke modal confirm blade nya --}}
+    <livewire:modal-confirm />
+    {{-- ini ngehook kedalam kecamatan delete livewire  --}}
+    @livewire('kecamatan.kecamatan-delete')
+    {{-- ini ngehook ke dalam atc agar kebaca script datatables nya --}}
     @include('mods.kecamatan.atc.kecamatan-data-atc')
 </div>

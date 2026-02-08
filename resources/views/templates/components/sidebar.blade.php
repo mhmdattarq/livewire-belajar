@@ -17,7 +17,7 @@ new class extends Component {
                     <li class="menu-title">Menu</li>
 
                     <li>
-                        <a href="{{ route('dashboard') }}" wire:navigate class="waves-effect">
+                        <a href="{{ route('dashboard') }}" class="waves-effect">
                             <i class=" ri-home-4-line"></i>
                             <span>Dashboard</span>
                         </a>
@@ -29,8 +29,8 @@ new class extends Component {
                             <span>Kecamatan</span>
                         </a>
                         <ul class="sub-menu" aria-expanded="false">
-                            <li><a href="{{ route('kecamatan.data') }}" wire:navigate>Data Kecamatan</a></li>
-                            <li><a href="{{ route('kecamatan.create') }}" wire:navigate>Tambah Kecamatan</a></li>
+                            <li><a href="{{ route('kecamatan.data') }}">Data Kecamatan</a></li>
+                            <li><a href="{{ route('kecamatan.create') }}">Tambah Kecamatan</a></li>
                         </ul>
                     </li>
                 </ul>

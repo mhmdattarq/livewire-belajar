@@ -49,13 +49,15 @@
                     searchable: true,
                     render: function(data, type, row, meta) {
                         let html = `
-                        <div class="btn-group-vertical" role="group" aria-label="Vertical button group">
-                            <div class="btn-group" role="group">
-                                <button id="btnGroupVerticalDrop1" type="button" class="btn btn-primary dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                         <div class="btn-group-vertical">
+                            <div class="btn-group">
+                                <button type="button" class="btn btn-primary dropdown-toggle btn-sm" data-bs-toggle="dropdown">
                                     <i class="mdi mdi-chevron-down"></i>
                                 </button>
-                                <div class="dropdown-menu" aria-labelledby="btnGroupVerticalDrop1" style="">
-                                    <a class="dropdown-item" href="#">Dropdown link</a>
+                                <div class="dropdown-menu">
+                                    <a class="dropdown-item text-danger" href="#" data-bs-toggle="modal" data-bs-target="#modalConfirm" wire:click="hookModalConfirm(${data.id},'${data.nama_kecamatan}')">
+                                        <i class="fa fa-trash me-2"></i>Hapus
+                                    </a>
                                     <a class="dropdown-item" href="#">Dropdown link</a>
                                 </div>
                             </div>
